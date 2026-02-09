@@ -1,0 +1,1173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Home</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  </head>
+
+  <body>
+    <!-- header start
+    =========================================== -->
+    <header class="header" id="header">
+      <div class="auto__container">
+        <div class="header__inner">
+          <a href="index.html" class="header__inner-logo">
+            <img src="./images/logo.svg" alt="logo" />
+          </a>
+          <nav class="nav" id="menu">
+            <div class="nav__inner">
+              <ul class="nav__inner-links">
+                <li>
+                  <a href="#work" class="links"> Jak to funguje </a>
+                </li>
+                <li>
+                  <a href="#features" class="links"> Vlastnosti </a>
+                </li>
+                <li>
+                  <a href="#order" class="links">
+                    Poptávky rovnou jako zakázky
+                  </a>
+                </li>
+                <li>
+                  <a href="#pricing" class="links"> Ceny </a>
+                </li>
+              </ul>
+              <button
+                type="button"
+                class="button primary sm modallBtn"
+                data-tab="#modal-1"
+              >
+                Začít zdarma
+              </button>
+            </div>
+          </nav>
+          <div class="header__inner-buttons">
+            <button
+              type="button"
+              class="button primary sm modallBtn"
+              data-tab="#modal-1"
+            >
+              Začít zdarma
+            </button>
+            <div class="burger" id="menuBtn">
+              <span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- header end
+    =========================================== -->
+    <main class="main" id="home">
+      <div class="wrapper">
+        <!-- hero start
+    =========================================== -->
+        <section class="hero">
+          <div class="auto__container">
+            <div class="hero__inner">
+              <div
+                class="hero__inner-title wow fadeInUp"
+                data-wow-duration="1s"
+                data-wow-delay=".2s"
+              >
+                <h1>
+                  <span class="hero-highlight">Mějte zakázky</span> pod
+                  kontrolou
+                </h1>
+              </div>
+              <div class="hero__inner-row">
+                <p
+                  class="wow fadeInUp"
+                  data-wow-duration="1s"
+                  data-wow-delay=".4s"
+                >
+                  Klienti, zakázky, kalendář, poznámky i přehledy – v jedné
+                  jednoduché aplikaci
+                </p>
+                <div
+                  class="hero__inner-buttons wow fadeInUp"
+                  data-wow-duration="1s"
+                  data-wow-delay=".6s"
+                >
+                  <a href="#" class="button solid">Jak to funguje</a>
+                  <a href="#" class="button primary">Začít zdarma</a>
+                </div>
+              </div>
+              <div
+                class="heroBanner wow fadeInUp"
+                data-wow-duration="1s"
+                data-wow-delay=".8s"
+              >
+                <a href="#order" class="heroBanner__play">
+                  <img src="./images/icons/play.svg" alt="play" />
+                </a>
+                <div class="heroBanner__image">
+                  <img src="./images/hero/banner.webp" alt="banner" />
+                  <img src="./images/features/1.webp" alt="banner" />
+                  <img src="./images/features/2.webp" alt="banner" />
+                  <img src="./images/features/3.webp" alt="banner" />
+                  <img src="./images/features/4.webp" alt="banner" />
+                </div>
+                <div class="heroPhone">
+                  <div class="heroPhone__inner">
+                    <img src="./images/hero/phone.webp" alt="phone" />
+                    <img src="./images/features/1.webp" alt="banner" />
+                    <img src="./images/features/2.webp" alt="banner" />
+                    <img src="./images/features/3.webp" alt="banner" />
+                    <img src="./images/features/4.webp" alt="banner" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- hero end
+    =========================================== -->
+        <!-- partners start
+    =========================================== -->
+        <section class="partners">
+          <div class="partners__inner">
+            <div
+              class="partners__inner-title wow fadeInUp"
+              data-wow-duration="1s"
+              data-wow-delay=".2s"
+            >
+              <h3>
+                Už dost každodenních
+                <span class="hero-highlight">komplikací</span>
+              </h3>
+            </div>
+            <div class="partners__inner-row">
+              <div class="partners__track">
+                <div class="partnersItem">
+                  <span>
+                    <img src="./images/partners/1.svg" alt="icon" />
+                  </span>
+                  Poznámky v chatech
+                </div>
+                <div class="partnersItem">
+                  <span>
+                    <img src="./images/partners/2.svg" alt="icon" />
+                  </span>
+                  Fotky bez souvislostí
+                </div>
+                <div class="partnersItem">
+                  <span>
+                    <img src="./images/partners/3.svg" alt="icon" />
+                  </span>
+                  Zmeškané termíny
+                </div>
+                <div class="partnersItem">
+                  <span>
+                    <img src="./images/partners/4.svg" alt="icon" />
+                  </span>
+                  Příliš mnoho nástrojů
+                </div>
+                <div class="partnersItem">
+                  <span>
+                    <img src="./images/partners/1.svg" alt="icon" />
+                  </span>
+                  Poznámky v chatech
+                </div>
+                <div class="partnersItem">
+                  <span>
+                    <img src="./images/partners/2.svg" alt="icon" />
+                  </span>
+                  Fotky bez souvislostí
+                </div>
+                <div class="partnersItem">
+                  <span>
+                    <img src="./images/partners/3.svg" alt="icon" />
+                  </span>
+                  Zmeškané termíny
+                </div>
+                <div class="partnersItem">
+                  <span>
+                    <img src="./images/partners/4.svg" alt="icon" />
+                  </span>
+                  Příliš mnoho nástrojů
+                </div>
+                <div class="partnersItem">
+                  <span>
+                    <img src="./images/partners/1.svg" alt="icon" />
+                  </span>
+                  Poznámky v chatech
+                </div>
+                <div class="partnersItem">
+                  <span>
+                    <img src="./images/partners/2.svg" alt="icon" />
+                  </span>
+                  Fotky bez souvislostí
+                </div>
+                <div class="partnersItem">
+                  <span>
+                    <img src="./images/partners/3.svg" alt="icon" />
+                  </span>
+                  Zmeškané termíny
+                </div>
+                <div class="partnersItem">
+                  <span>
+                    <img src="./images/partners/4.svg" alt="icon" />
+                  </span>
+                  Příliš mnoho nástrojů
+                </div>
+                <div class="partnersItem">
+                  <span>
+                    <img src="./images/partners/1.svg" alt="icon" />
+                  </span>
+                  Poznámky v chatech
+                </div>
+                <div class="partnersItem">
+                  <span>
+                    <img src="./images/partners/2.svg" alt="icon" />
+                  </span>
+                  Fotky bez souvislostí
+                </div>
+                <div class="partnersItem">
+                  <span>
+                    <img src="./images/partners/3.svg" alt="icon" />
+                  </span>
+                  Zmeškané termíny
+                </div>
+                <div class="partnersItem">
+                  <span>
+                    <img src="./images/partners/4.svg" alt="icon" />
+                  </span>
+                  Příliš mnoho nástrojů
+                </div>
+              </div>
+            </div>
+            <div
+              class="partners__inner-foot wow fadeInUp"
+              data-wow-duration="1s"
+              data-wow-delay=".4s"
+            >
+              <h3 class="highlight">
+                <span> Fachman dává všechno </span> <br />
+                na jedno místo
+              </h3>
+            </div>
+          </div>
+        </section>
+        <!-- partners end
+  =========================================== -->
+        <!-- work start
+    =========================================== -->
+        <div class="anchor" id="work"></div>
+        <section class="work">
+          <div class="auto__container">
+            <div class="work__inner">
+              <div
+                class="work__inner-title wow fadeInUp"
+                data-wow-duration="1s"
+                data-wow-delay=".1s"
+              >
+                <h2>Jak to <span class="hero-highlight">funguje</span></h2>
+              </div>
+              <div class="work__inner-row">
+                <div
+                  class="workItem wow fadeInUp"
+                  data-wow-duration="1s"
+                  data-wow-delay=".2s"
+                >
+                  <div class="workItem__top">
+                    <h4 class="highlight"><span>Vytvoříte</span> zakázku</h4>
+                    <h4>01</h4>
+                  </div>
+                  <p>
+                    Zadáte základní informace o zakázce, klientovi, místě a
+                    termínu. Zakázku vytvoříte během chvíle, bez zbytečného
+                    nastavování.
+                  </p>
+                </div>
+                <div
+                  class="workItem wow fadeInUp"
+                  data-wow-duration="1s"
+                  data-wow-delay=".4s"
+                >
+                  <div class="workItem__top">
+                    <h4 class="highlight">
+                      <span>Naplánujete</span> ji do kalendáře
+                    </h4>
+                    <h4>02</h4>
+                  </div>
+                  <p>
+                    Zakázku jednoduše umístíte do kalendáře. Hned vidíte
+                    obsazenost, časové bloky i případné kolize.
+                  </p>
+                </div>
+                <div
+                  class="workItem wow fadeInUp"
+                  data-wow-duration="1s"
+                  data-wow-delay=".6s"
+                >
+                  <div class="workItem__top">
+                    <h4 class="highlight">
+                      <span>Přidáte</span> poznámky a fotky
+                    </h4>
+                    <h4>03</h4>
+                  </div>
+                  <p>
+                    Ke každé zakázce ukládáte poznámky, fotky a důležité
+                    informace. Vše zůstává přehledně u zakázky, bez hledání
+                    jinde.
+                  </p>
+                </div>
+                <div
+                  class="workItem wow fadeInUp"
+                  data-wow-duration="1s"
+                  data-wow-delay=".8s"
+                >
+                  <div class="workItem__top">
+                    <h4 class="highlight">Máte <span>přehled a klid</span></h4>
+                    <h4>04</h4>
+                  </div>
+                  <p>
+                    Vidíte stav zakázek, hotovou práci i to, co vás čeká. Máte
+                    kontrolu nad prací i časem.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="work__inner-foot wow fadeInUp"
+                data-wow-duration="1s"
+                data-wow-delay=".9s"
+              >
+                <a href="#" class="button primary"> Začít zdarma </a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- work end
+=========================================== -->
+      </div>
+
+      <!-- features start
+    =========================================== -->
+      <div class="anchor" id="features"></div>
+      <section class="features">
+        <div class="auto__container">
+          <div class="features__title">
+            <h2>
+              Klíčové vlastnosti a <span class="hero-highlight">výhody</span>
+            </h2>
+          </div>
+          <div class="features__inner">
+            <div class="features__nav">
+              <div class="features__item-content active" data-index="0">
+                <h3
+                  class="wow fadeInUp"
+                  data-wow-duration=".4s"
+                  data-wow-delay=".4s"
+                >
+                  Zakázky <span>přehledně</span> na <span>jednom místě</span>
+                </h3>
+                <p
+                  class="wow fadeInUp"
+                  data-wow-duration=".4s"
+                  data-wow-delay=".6s"
+                >
+                  Všechny zakázky máte v jednom systému se stavem, termínem a
+                  přiřazením techniků. U každé zakázky vidíte klienta, adresu,
+                  čas, poznámky, fotky i kompletní historii.
+                </p>
+              </div>
+              <div class="features__item-content" data-index="1">
+                <h3
+                  class="wow fadeInUp"
+                  data-wow-duration=".4s"
+                  data-wow-delay=".4s"
+                >
+                  Kalendář, který <span>hlídá termíny</span>
+                </h3>
+                <p
+                  class="wow fadeInUp"
+                  data-wow-duration=".4s"
+                  data-wow-delay=".6s"
+                >
+                  Zakázky plánujete do denního, týdenního nebo měsíčního
+                  kalendáře. Okamžitě vidíte obsazenost, vytíženost týmu i
+                  případné kolize.
+                </p>
+              </div>
+              <div class="features__item-content" data-index="2">
+                <h3
+                  class="wow fadeInUp"
+                  data-wow-duration=".4s"
+                  data-wow-delay=".4s"
+                >
+                  Klienti a historie <span>bez hledání</span>
+                </h3>
+                <p
+                  class="wow fadeInUp"
+                  data-wow-duration=".4s"
+                  data-wow-delay=".6s"
+                >
+                  Každý klient má vlastní kartu s kontaktními údaji, adresou a
+                  historií zakázek. Rychle se vrátíte k předchozí práci nebo
+                  opakovaným zakázkám.
+                </p>
+              </div>
+              <div class="features__item-content" data-index="3">
+                <h3
+                  class="wow fadeInUp"
+                  data-wow-duration=".4s"
+                  data-wow-delay=".4s"
+                >
+                  Poznámky a fotky <span>přímo u zakázky</span>
+                </h3>
+                <p
+                  class="wow fadeInUp"
+                  data-wow-duration=".4s"
+                  data-wow-delay=".6s"
+                >
+                  Ke každé zakázce ukládáte poznámky, fotodokumentaci a důležité
+                  informace. Vše zůstává přehledně u zakázky, bez hledání v
+                  chatech nebo galerii.
+                </p>
+              </div>
+              <div class="features__item-content" data-index="4">
+                <h3
+                  class="wow fadeInUp"
+                  data-wow-duration=".4s"
+                  data-wow-delay=".4s"
+                >
+                  Přehledné <span>statistiky a reporty</span>
+                </h3>
+                <p
+                  class="wow fadeInUp"
+                  data-wow-duration=".4s"
+                  data-wow-delay=".6s"
+                >
+                  Získáte přehled o počtu zakázek, vytíženosti techniků a vývoji
+                  v čase. Data můžete filtrovat a exportovat.
+                </p>
+              </div>
+              <div class="features__item-content" data-index="5">
+                <h3
+                  class="wow fadeInUp"
+                  data-wow-duration=".4s"
+                  data-wow-delay=".4s"
+                >
+                  Rychlá platba a fakturace <span>bez řešení</span>
+                </h3>
+                <p
+                  class="wow fadeInUp"
+                  data-wow-duration=".4s"
+                  data-wow-delay=".6s"
+                >
+                  Ke zakázce snadno vytvoříte QR kód pro okamžitou platbu.
+                  Hotovou zakázku jedním klikem odešlete do iDokladu a vystavíte
+                  fakturu bez ručního přepisování.
+                </p>
+              </div>
+            </div>
+            <div class="features__items">
+              <div class="features__item">
+                <div class="features__item-image active" data-index="0">
+                  <img src="./images/features/1.webp" alt="banner" />
+                </div>
+              </div>
+              <div class="features__item">
+                <div class="features__item-image" data-index="1">
+                  <img src="./images/features/2.webp" alt="banner" />
+                </div>
+              </div>
+              <div class="features__item">
+                <div class="features__item-image" data-index="2">
+                  <img src="./images/features/3.webp" alt="banner" />
+                </div>
+              </div>
+              <div class="features__item">
+                <div class="features__item-image" data-index="3">
+                  <img src="./images/features/4.webp" alt="banner" />
+                </div>
+              </div>
+              <div class="features__item">
+                <div class="features__item-image" data-index="4">
+                  <img src="./images/features/5.webp" alt="banner" />
+                </div>
+              </div>
+              <div class="features__item">
+                <div class="features__item-image" data-index="5">
+                  <img src="./images/features/6.webp" alt="banner" />
+                </div>
+              </div>
+            </div>
+            <div class="features__inner-col">
+              <div class="featuresItem">
+                <div class="featuresItem__content">
+                  <h3
+                    class="wow fadeInUp"
+                    data-wow-duration="1s"
+                    data-wow-delay=".4s"
+                  >
+                    Zakázky <span>přehledně</span> na <span>jednom místě</span>
+                  </h3>
+                  <p
+                    class="wow fadeInUp"
+                    data-wow-duration="1s"
+                    data-wow-delay=".6s"
+                  >
+                    Všechny zakázky máte v jednom systému se stavem, termínem a
+                    přiřazením techniků. U každé zakázky vidíte klienta, adresu,
+                    čas, poznámky, fotky i kompletní historii.
+                  </p>
+                </div>
+                <div
+                  class="featuresItem__banner wow fadeInUp"
+                  data-wow-duration="1s"
+                  data-wow-delay=".2s"
+                >
+                  <img src="./images/features/1.webp" alt="banner" />
+                </div>
+              </div>
+              <div class="featuresItem">
+                <div class="featuresItem__content">
+                  <h3
+                    class="wow fadeInUp"
+                    data-wow-duration="1s"
+                    data-wow-delay=".4s"
+                  >
+                    Kalendář, který <span>hlídá termíny</span>
+                  </h3>
+                  <p
+                    class="wow fadeInUp"
+                    data-wow-duration="1s"
+                    data-wow-delay=".6s"
+                  >
+                    Zakázky plánujete do denního, týdenního nebo měsíčního
+                    kalendáře. Okamžitě vidíte obsazenost, vytíženost týmu i
+                    případné kolize.
+                  </p>
+                </div>
+                <div
+                  class="featuresItem__banner wow fadeInUp"
+                  data-wow-duration="1s"
+                  data-wow-delay=".2s"
+                >
+                  <img src="./images/features/2.webp" alt="banner" />
+                </div>
+              </div>
+              <div class="featuresItem">
+                <div class="featuresItem__content">
+                  <h3
+                    class="wow fadeInUp"
+                    data-wow-duration="1s"
+                    data-wow-delay=".4s"
+                  >
+                    Klienti a historie <span>bez hledání</span>
+                  </h3>
+                  <p
+                    class="wow fadeInUp"
+                    data-wow-duration="1s"
+                    data-wow-delay=".6s"
+                  >
+                    Každý klient má vlastní kartu s kontaktními údaji, adresou a
+                    historií zakázek. Rychle se vrátíte k předchozí práci nebo
+                    opakovaným zakázkám.
+                  </p>
+                </div>
+                <div
+                  class="featuresItem__banner wow fadeInUp"
+                  data-wow-duration="1s"
+                  data-wow-delay=".2s"
+                >
+                  <img src="./images/features/3.webp" alt="banner" />
+                </div>
+              </div>
+              <div class="featuresItem">
+                <div class="featuresItem__content">
+                  <h3
+                    class="wow fadeInUp"
+                    data-wow-duration="1s"
+                    data-wow-delay=".4s"
+                  >
+                    Poznámky a fotky <span>přímo u zakázky</span>
+                  </h3>
+                  <p
+                    class="wow fadeInUp"
+                    data-wow-duration="1s"
+                    data-wow-delay=".6s"
+                  >
+                    Ke každé zakázce ukládáte poznámky, fotodokumentaci a
+                    důležité informace. Vše zůstává přehledně u zakázky, bez
+                    hledání v chatech nebo galerii.
+                  </p>
+                </div>
+                <div
+                  class="featuresItem__banner wow fadeInUp"
+                  data-wow-duration="1s"
+                  data-wow-delay=".2s"
+                >
+                  <img src="./images/features/4.webp" alt="banner" />
+                </div>
+              </div>
+              <div class="featuresItem">
+                <div class="featuresItem__content">
+                  <h3
+                    class="wow fadeInUp"
+                    data-wow-duration="1s"
+                    data-wow-delay=".4s"
+                  >
+                    Přehledné <span>statistiky a reporty</span>
+                  </h3>
+                  <p
+                    class="wow fadeInUp"
+                    data-wow-duration="1s"
+                    data-wow-delay=".6s"
+                  >
+                    Získáte přehled o počtu zakázek, vytíženosti techniků a
+                    vývoji v čase. Data můžete filtrovat a exportovat.
+                  </p>
+                </div>
+                <div
+                  class="featuresItem__banner wow fadeInUp"
+                  data-wow-duration="1s"
+                  data-wow-delay=".2s"
+                >
+                  <img src="./images/features/5.webp" alt="banner" />
+                </div>
+              </div>
+              <div class="featuresItem">
+                <div class="featuresItem__content">
+                  <h3
+                    class="wow fadeInUp"
+                    data-wow-duration="1s"
+                    data-wow-delay=".4s"
+                  >
+                    Rychlá platba a fakturace <span>bez řešení</span>
+                  </h3>
+                  <p
+                    class="wow fadeInUp"
+                    data-wow-duration="1s"
+                    data-wow-delay=".6s"
+                  >
+                    Ke zakázce snadno vytvoříte QR kód pro okamžitou platbu.
+                    Hotovou zakázku jedním klikem odešlete do iDokladu a
+                    vystavíte fakturu bez ručního přepisování.
+                  </p>
+                </div>
+                <div
+                  class="featuresItem__banner wow fadeInUp"
+                  data-wow-duration="1s"
+                  data-wow-delay=".2s"
+                >
+                  <img src="./images/features/6.webp" alt="banner" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- features end
+=========================================== -->
+      <div class="wrapper">
+        <!-- order start
+    =========================================== -->
+        <div class="anchor" id="order"></div>
+        <section class="order">
+          <div class="auto__container">
+            <div class="order__inner">
+              <div class="order__inner-top">
+                <div
+                  class="order__inner-title wow fadeInLeft"
+                  data-wow-duration="1s"
+                  data-wow-delay=".3s"
+                >
+                  <h2>
+                    Poptávky z webu
+                    <span class="hero-highlight">rovnou</span> jako
+                    <span class="hero-highlight2">zakázky</span>
+                  </h2>
+                </div>
+                <div
+                  class="order__inner-text wow fadeInRight"
+                  data-wow-duration="1s"
+                  data-wow-delay=".6s"
+                >
+                  <p>
+                    Poptávky z formuláře se zobrazí v přehledném seznamu. Jedním
+                    klikem je převedete na zakázku včetně všech údajů a příloh.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="order__inner-banner wow fadeInUp"
+                data-wow-duration="1s"
+                data-wow-delay=".8s"
+              >
+                <div class="video" id="videoBanner">
+                  <video
+                    src="./images/video.mp4"
+                    poster="./images/poster.webp"
+                  ></video>
+                  <div class="video__play" id="videoPlay">
+                    <span>
+                      <img src="./images/icons/play.svg" alt="play" />
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="order__inner-foot wow fadeInUp"
+                data-wow-duration="1s"
+                data-wow-delay=".9s"
+              >
+                <h4>Bez přepisování a zbytečné administrativy</h4>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- order end
+=========================================== -->
+        <!-- pricing start
+    =========================================== -->
+        <div class="anchor" id="pricing"></div>
+        <section class="pricing">
+          <div class="auto__container">
+            <div class="pricing__inner">
+              <div
+                class="pricing__inner-title wow fadeInUp"
+                data-wow-duration="1s"
+                data-wow-delay=".3s"
+              >
+                <h2>Ceny</h2>
+              </div>
+              <div class="pricing__inner-row">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <a href="#" class="pricingItem">
+                      <div class="pricingItem__top">
+                        <h5>Start</h5>
+                        <div class="pricingItem__number">
+                          <h3 class="big">0</h3>
+                          <p>Kč / měsíc</p>
+                        </div>
+                        <p>
+                          Základní přehled zakázek a klientů pro jednotlivce.
+                        </p>
+                        <div class="button primary sm">Začít zdarma</div>
+                      </div>
+                      <div class="pricingItem__body">
+                        <ul>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Základní správa zakázek</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Správa klientů</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Kalendář</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>1 uživatel</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Do 10 klientů</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Do 20 aktivních zakázek</p>
+                          </li>
+                        </ul>
+                      </div>
+                    </a>
+                  </div>
+                  <div class="swiper-slide">
+                    <a href="#" class="pricingItem">
+                      <div class="pricingItem__top">
+                        <h5>Řemeslník</h5>
+                        <div class="pricingItem__number">
+                          <h3 class="big">499</h3>
+                          <p>Kč / měsíc</p>
+                        </div>
+                        <p>Ideální plán pro aktivní řemeslníky a menší týmy.</p>
+                        <div class="button primary sm">Vybrat plán</div>
+                      </div>
+                      <div class="pricingItem__body">
+                        <p>Všechny funkce Start a navíc:</p>
+                        <ul>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Až 5 uživatelů</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Do 50 klientů</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Do 100 aktivních zakázek</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Opakující se zakázky</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Poznámky techniků</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Pokročilé reporty</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Emailová podpora</p>
+                          </li>
+                        </ul>
+                      </div>
+                    </a>
+                  </div>
+                  <div class="swiper-slide">
+                    <a href="#" class="pricingItem uniq">
+                      <div class="pricingItem__tag">
+                        <p>Doporučeno</p>
+                      </div>
+                      <div class="pricingItem__top">
+                        <h5>Profesionál</h5>
+                        <div class="pricingItem__number">
+                          <h3 class="big">1 499</h3>
+                          <p>Kč / měsíc</p>
+                        </div>
+                        <p>
+                          Pro firmy, které chtějí mít práci skutečně pod
+                          kontrolou.
+                        </p>
+                        <div class="button primary sm">Vybrat plán</div>
+                      </div>
+                      <div class="pricingItem__body">
+                        <p>Všechny funkce Řemeslník a navíc:</p>
+                        <ul>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Až 15 uživatelů</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Do 250 klientů</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Do 500 aktivních zakázek</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Opakující se zakázky</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Poznámky techniků</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Formulář poptávek</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Pokročilé reporty</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Prioritní podpora</p>
+                          </li>
+                        </ul>
+                      </div>
+                    </a>
+                  </div>
+                  <div class="swiper-slide">
+                    <a href="#" class="pricingItem">
+                      <div class="pricingItem__top">
+                        <h5>Firma</h5>
+                        <div class="pricingItem__number">
+                          <p>Na vyžádání</p>
+                        </div>
+                        <p>Řešení na míru pro větší firmy a organizace.</p>
+                        <div class="button primary sm">Kontaktovat</div>
+                      </div>
+                      <div class="pricingItem__body">
+                        <ul>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Neomezený počet uživatelů</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Neomezený počet klientů</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Neomezený počet zakázek</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Formulář poptávek</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Prioritní podpora 24/7</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Vlastní branding</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>API přístup</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>Dedikovaný account manager</p>
+                          </li>
+                          <li>
+                            <span>
+                              <img src="./images/icons/check.svg" alt="check" />
+                            </span>
+                            <p>SLA garance</p>
+                          </li>
+                        </ul>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="pricing__inner-foot wow fadeInUp"
+                data-wow-duration="1s"
+                data-wow-delay=".5s"
+              >
+                <p>Plán můžete kdykoliv změnit nebo zrušit</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- pricing end
+=========================================== -->
+        <!-- footer start
+    =========================================== -->
+        <footer class="footer">
+          <div class="auto__container">
+            <div class="footer__inner">
+              <div class="footer__inner-row">
+                <a href="index.html" class="footer__inner-logo">
+                  <img src="./images/logo-light.svg" alt="logo" />
+                </a>
+                <div class="footer__inner-social">
+                  <a href="#">
+                    <svg>
+                      <use xlink:href="#twitter"></use>
+                    </svg>
+                  </a>
+                  <a href="#">
+                    <svg>
+                      <use xlink:href="#instagram"></use>
+                    </svg>
+                  </a>
+                  <a href="#">
+                    <svg>
+                      <use xlink:href="#linkedin"></use>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="footer__inner-copy">
+                <a href="privacy.html"> Zásady ochrany osobních údajů </a>
+                <p>Fachman.app © 2026. Všechna práva vyhrazena.</p>
+              </div>
+            </div>
+          </div>
+        </footer>
+        <!-- footer end
+    =========================================== -->
+        <!-- modals start-->
+        <div class="modall" id="modal-1">
+          <div class="modall__inner">
+            <div class="modall__inner-head">
+              <h3>Kontaktujte nás</h3>
+              <div class="modall__inner-close modallClose" data-modal="modal-1">
+                <svg>
+                  <use xlink:href="#closeIcon"></use>
+                </svg>
+              </div>
+            </div>
+            <form action="#" class="modall__inner-form">
+              <label class="input__outer">
+                <p>Name</p>
+                <div class="input">
+                  <input type="text" placeholder="Type here..." required />
+                </div>
+              </label>
+              <label class="input__outer">
+                <p>Email</p>
+                <div class="input">
+                  <input type="email" placeholder="Type here..." required />
+                </div>
+              </label>
+              <label class="input__outer">
+                <p>Phone</p>
+                <div class="input">
+                  <input type="tel" placeholder="Type here..." required />
+                </div>
+              </label>
+              <label class="input__outer">
+                <p>Message</p>
+                <div class="input">
+                  <textarea
+                    name=""
+                    id=""
+                    rows="2"
+                    placeholder="Type here..."
+                  ></textarea>
+                </div>
+              </label>
+              <label class="check">
+                <div class="check__box">
+                  <input type="checkbox" required />
+                  <span> </span>
+                </div>
+                <p>Souhlasím se zásadami ochrany osobních údajů Fachman.app</p>
+              </label>
+              <button type="submit" class="button primary sm">
+                Odeslat zprávu
+              </button>
+            </form>
+          </div>
+        </div>
+        <!-- modals end-->
+      </div>
+    </main>
+    <!-- Sprites
+    =========================================== -->
+    <svg style="display: none">
+      <symbol id="closeIcon" viewBox="0 0 32 32">
+        <path
+          d="M16 17.405L9.23602 24.1693C9.05135 24.3538 8.81924 24.4482 8.53968 24.4527C8.26035 24.4569 8.02402 24.3624 7.83068 24.1693C7.63757 23.976 7.54102 23.7418 7.54102 23.4667C7.54102 23.1916 7.63757 22.9573 7.83068 22.764L14.595 16L7.83068 9.236C7.64624 9.05133 7.55179 8.81922 7.54735 8.53967C7.54313 8.26033 7.63757 8.024 7.83068 7.83067C8.02402 7.63756 8.25824 7.541 8.53335 7.541C8.80846 7.541 9.04268 7.63756 9.23602 7.83067L16 14.595L22.764 7.83067C22.9487 7.64622 23.1808 7.55178 23.4603 7.54733C23.7397 7.54311 23.976 7.63756 24.1693 7.83067C24.3625 8.024 24.459 8.25822 24.459 8.53333C24.459 8.80845 24.3625 9.04267 24.1693 9.236L17.405 16L24.1693 22.764C24.3538 22.9487 24.4482 23.1808 24.4527 23.4603C24.4569 23.7397 24.3625 23.976 24.1693 24.1693C23.976 24.3624 23.7418 24.459 23.4667 24.459C23.1916 24.459 22.9573 24.3624 22.764 24.1693L16 17.405Z"
+          fill="currentColor"
+        />
+        <path
+          d="M16 17.405L9.23602 24.1693C9.05135 24.3538 8.81924 24.4482 8.53968 24.4527C8.26035 24.4569 8.02402 24.3624 7.83068 24.1693C7.63757 23.976 7.54102 23.7418 7.54102 23.4667C7.54102 23.1916 7.63757 22.9573 7.83068 22.764L14.595 16L7.83068 9.236C7.64624 9.05133 7.55179 8.81922 7.54735 8.53967C7.54313 8.26033 7.63757 8.024 7.83068 7.83067C8.02402 7.63756 8.25824 7.541 8.53335 7.541C8.80846 7.541 9.04268 7.63756 9.23602 7.83067L16 14.595L22.764 7.83067C22.9487 7.64622 23.1808 7.55178 23.4603 7.54733C23.7397 7.54311 23.976 7.63756 24.1693 7.83067C24.3625 8.024 24.459 8.25822 24.459 8.53333C24.459 8.80845 24.3625 9.04267 24.1693 9.236L17.405 16L24.1693 22.764C24.3538 22.9487 24.4482 23.1808 24.4527 23.4603C24.4569 23.7397 24.3625 23.976 24.1693 24.1693C23.976 24.3624 23.7418 24.459 23.4667 24.459C23.1916 24.459 22.9573 24.3624 22.764 24.1693L16 17.405Z"
+          fill="white"
+          fill-opacity="0.3"
+        />
+      </symbol>
+      <symbol id="twitter" viewBox="0 0 22 22">
+        <path
+          d="M15.7695 3.55225H18.2975L12.776 9.86149L19.2715 18.4481H14.1868L10.2015 13.2417L5.64681 18.4481H3.11523L9.01986 11.6984L2.79297 3.55225H8.00651L11.6051 8.31103L15.7695 3.55225ZM14.8815 16.937H16.2816L7.24381 4.98454H5.73991L14.8815 16.937Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="instagram" viewBox="0 0 22 22">
+        <path
+          d="M10.7742 6.88241C8.49683 6.88241 6.65991 8.71932 6.65991 10.9967C6.65991 13.274 8.49683 15.1109 10.7742 15.1109C13.0515 15.1109 14.8884 13.274 14.8884 10.9967C14.8884 8.71932 13.0515 6.88241 10.7742 6.88241ZM10.7742 13.6715C9.30249 13.6715 8.09937 12.4719 8.09937 10.9967C8.09937 9.5214 9.29891 8.32186 10.7742 8.32186C12.2494 8.32186 13.449 9.5214 13.449 10.9967C13.449 12.4719 12.2458 13.6715 10.7742 13.6715ZM16.0164 6.71411C16.0164 7.24764 15.5867 7.67375 15.0567 7.67375C14.5232 7.67375 14.0971 7.24406 14.0971 6.71411C14.0971 6.18416 14.5268 5.75448 15.0567 5.75448C15.5867 5.75448 16.0164 6.18416 16.0164 6.71411ZM18.7413 7.68807C18.6804 6.40259 18.3868 5.26392 17.4451 4.32576C16.5069 3.38761 15.3682 3.09399 14.0828 3.02954C12.7579 2.95435 8.78687 2.95435 7.462 3.02954C6.18009 3.09041 5.04142 3.38403 4.09969 4.32218C3.15796 5.26034 2.86792 6.39901 2.80347 7.68449C2.72827 9.00936 2.72827 12.9804 2.80347 14.3053C2.86434 15.5907 3.15796 16.7294 4.09969 17.6676C5.04142 18.6057 6.17651 18.8993 7.462 18.9638C8.78687 19.039 12.7579 19.039 14.0828 18.9638C15.3682 18.9029 16.5069 18.6093 17.4451 17.6676C18.3832 16.7294 18.6768 15.5907 18.7413 14.3053C18.8165 12.9804 18.8165 9.01294 18.7413 7.68807ZM17.0297 15.7268C16.7504 16.4286 16.2097 16.9693 15.5043 17.2522C14.448 17.6711 11.9415 17.5745 10.7742 17.5745C9.60685 17.5745 7.09676 17.6676 6.04403 17.2522C5.3422 16.9729 4.80151 16.4322 4.51864 15.7268C4.09969 14.6705 4.19637 12.164 4.19637 10.9967C4.19637 9.82935 4.10327 7.31925 4.51864 6.26652C4.79793 5.5647 5.33862 5.02401 6.04403 4.74113C7.10034 4.32218 9.60685 4.41886 10.7742 4.41886C11.9415 4.41886 14.4516 4.32576 15.5043 4.74113C16.2061 5.02043 16.7468 5.56112 17.0297 6.26652C17.4486 7.32283 17.352 9.82935 17.352 10.9967C17.352 12.164 17.4486 14.6741 17.0297 15.7268Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="linkedin" viewBox="0 0 22 22">
+        <path
+          d="M6.34147 17.8752H3.01497V7.1652H6.34147V17.8752ZM4.67643 5.70426C3.61296 5.70426 2.75 4.8234 2.75 3.75993C2.75 3.24901 2.95296 2.75901 3.31424 2.39774C3.67552 2.03646 4.16551 1.8335 4.67643 1.8335C5.18735 1.8335 5.67735 2.03646 6.03863 2.39774C6.3999 2.75901 6.60286 3.24901 6.60286 3.75993C6.60286 4.8234 5.73991 5.70426 4.67643 5.70426ZM18.7881 17.8752H15.4687V12.6616C15.4687 11.4191 15.4437 9.82568 13.7393 9.82568C12.0098 9.82568 11.7448 11.1756 11.7448 12.5721V17.8752H8.42187V7.1652H11.6123V8.62614H11.6589C12.1029 7.78467 13.1878 6.89665 14.8063 6.89665C18.1722 6.89665 18.7917 9.11312 18.7917 11.992V17.8752H18.7881Z"
+          fill="currentColor"
+        />
+      </symbol>
+    </svg>
+    <!-- js
+    =========================================== -->
+    <script src="./js/wow.js"></script>
+    <script src="./js/swiper.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <script src="js/lenis.min.js"></script>
+    <script src="js/modals.js"></script>
+    <script src="js/parallax.js"></script>
+
+    <script>
+      const lenis = new Lenis();
+      function raf(time) {
+        lenis.raf(time);
+        ScrollTrigger.update();
+        requestAnimationFrame(raf);
+      }
+      requestAnimationFrame(raf);
+      // wow start
+      var wow = new WOW({
+        boxClass: "wow",
+        animateClass: "animated",
+        offset: 0,
+        mobile: true,
+        live: true,
+        scrollContainer: null,
+        resetAnimation: true,
+      });
+      wow.init();
+      // wow end
+    </script>
+  </body>
+</html>

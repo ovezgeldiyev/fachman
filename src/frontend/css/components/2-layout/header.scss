@@ -1,0 +1,110 @@
+@use "../1-main/variables.scss" as *;
+@use "../mixin/mixin.scss" as *;
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 20;
+  transition: 0.3s ease;
+  &.sticky {
+    background: $white;
+    box-shadow: 0 3px 6px rgba($color: #000000, $alpha: 0.16);
+    .header {
+      &__inner {
+        padding: 24px 0;
+      }
+    }
+  }
+  &__inner {
+    padding: 24px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &-logo {
+      width: 174px;
+      display: flex;
+      img {
+        width: 100%;
+      }
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .header {
+    &.sticky {
+      .header {
+        &__inner {
+          padding: 16px 0;
+        }
+      }
+    }
+    &__inner {
+      padding: 16px 0 0;
+      &-logo {
+        width: 160px;
+      }
+    }
+  }
+}
+// 1024px
+@include lg-xlg {
+  .header {
+    &.active {
+      background: $white;
+      .header {
+        &__inner {
+          padding: 16px 0;
+        }
+      }
+    }
+    &__inner {
+      &-buttons {
+        display: flex;
+        align-items: center;
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .header {
+    &.sticky {
+      .header {
+        &__inner {
+          padding: 24px 0;
+        }
+      }
+    }
+    &.active {
+      .header {
+        &__inner {
+          padding: 24px 0;
+        }
+      }
+    }
+    &__inner {
+      padding: 24px 0 0;
+      &-logo {
+        width: 121px;
+      }
+      &-buttons {
+        .button {
+          display: none;
+        }
+      }
+    }
+  }
+}
+
+@keyframes sticky {
+  0% {
+    top: 0;
+    opacity: 0;
+  }
+  100% {
+    top: 30px;
+    opacity: 1;
+  }
+}

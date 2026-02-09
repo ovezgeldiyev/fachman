@@ -1,0 +1,33 @@
+@use "../1-main/variables.scss" as *;
+@use "../mixin/mixin.scss" as *;
+.intro {
+  background: rgba(52, 134, 212, 0.2);
+  padding: 152px 0 64px;
+  text-align: center;
+  h1 {
+    margin-bottom: 24px;
+    color: $main;
+    span {
+      color: $primary-light;
+    }
+  }
+}
+.privacy {
+  margin: 64px 0;
+  &__inner {
+    max-width: 584px;
+    margin: 0 auto;
+  }
+  &Content {
+    margin-bottom: 48px;
+    &:last-child {
+      margin: 0;
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .intro {
+    padding: 120px 0 48px;
+  }
+}
